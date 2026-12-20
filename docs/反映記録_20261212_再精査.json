@@ -1,0 +1,15 @@
+{
+  "status": "反映済み",
+  "version": "0.9.5-dev",
+  "atJst": "20261212_213541",
+  "workspace": ".",
+  "backup": ".",
+  "war": ".",
+  "warSha256": "5d45c8a8ec3806857f00f07efcd812456cf6f1754d1602393f9c9891bbd17047",
+  "publishedUpdated": true,
+  "jspCacheBackedUp": false,
+  "legacyRootWarBackedUp": true,
+  "databaseChanged": false,
+  "serverConfigurationChanged": false,
+  "piDeploymentPerformed": false
+}

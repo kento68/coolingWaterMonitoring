@@ -1,0 +1,16 @@
+{
+  "status": "反映済み",
+  "atJst": "20261212_201958",
+  "workspace": ".",
+  "backup": ".",
+  "warSha256": "9d4097645b36c09996ee1c2635cc5d82b5c140635997546796f7278ce69c4341",
+  "projects": [
+    "coolingWaterMonitoring",
+    "coolingWaterMonitoring_tomcat"
+  ],
+  "publishedUpdated": true,
+  "jspCacheBackedUp": true,
+  "databaseChanged": false,
+  "serverConfigurationChanged": false,
+  "piDeploymentPerformed": false
+}

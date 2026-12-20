@@ -1,0 +1,4 @@
+{
+  "local": {"host":"127.0.0.1","port":3306,"database":"coolingwatermonitoring","username":"coolingwater_web","password":"${DB_PASSWORD}"},
+  "master": {"host":"127.0.0.1","port":13306,"username":"coolingwater_reader","password":"${DB_PASSWORD}"}
+}

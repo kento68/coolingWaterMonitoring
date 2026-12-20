@@ -1,0 +1,1016 @@
+{
+  "web": [
+    {
+      "name": "未認証の画面直アクセスはLoginへ移動",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未認証APIは401",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未認証セッションAPIは401",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証前一覧は有効3名のみ",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証画面no-store",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "Login 1920×1080スクロールなし",
+      "result": "合格",
+      "detail": "{\"w\":1920,\"h\":1080,\"vw\":1920,\"vh\":1080}"
+    },
+    {
+      "name": "Login 1600×900スクロールなし",
+      "result": "合格",
+      "detail": "{\"w\":1600,\"h\":900,\"vw\":1600,\"vh\":900}"
+    },
+    {
+      "name": "Login 1366×768スクロールなし",
+      "result": "合格",
+      "detail": "{\"w\":1366,\"h\":768,\"vw\":1366,\"vh\":768}"
+    },
+    {
+      "name": "Login 1280×720スクロールなし",
+      "result": "合格",
+      "detail": "{\"w\":1280,\"h\":720,\"vw\":1280,\"vh\":720}"
+    },
+    {
+      "name": "Login 1024×768スクロールなし",
+      "result": "合格",
+      "detail": "{\"w\":1024,\"h\":768,\"vw\":1024,\"vh\":768}"
+    },
+    {
+      "name": "CSRF不一致403",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "PIN5文字拒否400",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "PIN2文字拒否400",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "無効ユーザー認証拒否401",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未登録ユーザー認証拒否401",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "誤PIN認証拒否401",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "失敗画面にPIN再表示なし",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者・3文字PINログイン（先頭0・英数）",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者認証後セッション更新",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者権限保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者測定API",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者履歴API・50件制限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者履歴csv出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者履歴xlsx出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者ユーザーマスタ権限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者閾値更新CSRF/権限拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ monitor",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ historyPanel",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ trend",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ settings",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ overview",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ analysis",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ masters",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ operations",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者タブ management",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者ブラウザ実行例外なし",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者ログアウト",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "作業者ログアウト後API拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者・4文字PINログイン（先頭0・英数）",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者認証後セッション更新",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者権限保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者測定API",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者履歴API・50件制限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者履歴csv出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者履歴xlsx出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者ユーザーマスタ権限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者閾値更新CSRF/権限拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ monitor",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ historyPanel",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ trend",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ settings",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ overview",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ analysis",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ masters",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ operations",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者タブ management",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者ブラウザ実行例外なし",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者ログアウト",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "承認者ログアウト後API拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者・3文字PINログイン（先頭0・英数）",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者認証後セッション更新",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者権限保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者測定API",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者履歴API・50件制限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者履歴csv出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者履歴xlsx出力",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者ユーザーマスタ権限",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者閾値更新CSRF/権限拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ monitor",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ historyPanel",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ trend",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ settings",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ overview",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ analysis",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ masters",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ operations",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者タブ management",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者ブラウザ実行例外なし",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者ログアウト",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理者ログアウト後API拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 1回目",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 2回目",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 3回目",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 4回目",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 5回目",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証試行制限 6回目",
+      "result": "合格",
+      "detail": ""
+    }
+  ],
+  "extended": [
+    {
+      "name": "閾値保存・全角数値正規化",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "大小逆転の閾値拒否400",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "不正閾値はDB更新なし",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "継続時間範囲外拒否400",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "稼働履歴登録",
+      "result": "合格",
+      "detail": "{\"ok\":true}"
+    },
+    {
+      "name": "登録前正規化・空白整理",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "重複稼働の登録拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "稼働履歴終了",
+      "result": "合格",
+      "detail": "{\"ok\":true}"
+    },
+    {
+      "name": "基準値登録",
+      "result": "合格",
+      "detail": "{\"ok\":true}"
+    },
+    {
+      "name": "基準値終了",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "存在しない日付拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "保全履歴登録",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "不正文字をサーバーで拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "異常確認登録",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "異常確認の二重登録拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "管理参照 connections",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"1\",\"source_id\":\"TEST_SOURCE\",\"machine_id\":\"1\",\"circuit_name\":\"隔離試験回路\",\"valid_from_utc\":\"2026-12-11 11:58:49\",\"valid_to_utc\":null,\"enabled\":\"1\",\"remarks\":null}],\"storage\":null,\"health\":[],\"paged\":false,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 alarms",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"2\",\"connection_id\":\"1\",\"source_id\":\"TEST_SOURCE\",\"metric\":\"pressure_mpa\",\"severity\":\"CRITICAL\",\"occurred_at_utc\":\"2026-12-12 12:13:21.978\",\"recovered_at_utc\":null,\"acknowledged_at_utc\":\"2026-12-12 12:13:22.104\",\"acknowledged_by\":\"3\",\"measured_value\":\"0.9\",\"threshold_value\":null,\"detail\":null}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 operations",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"2\",\"connection_id\":\"1\",\"part_id\":\"1\",\"mold_code\":\"M01\",\"operating_state\":\"RUNNING\",\"started_at_utc\":\"2026-12-12 12:13:21.394\",\"ended_at_utc\":\"2026-12-12 12:13:21.673\",\"operator_id\":\"3\",\"remarks\":\"試験 稼働\"}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 baselines",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"2\",\"connection_id\":\"1\",\"part_id\":\"1\",\"mold_code\":\"M01\",\"metric\":\"pressure_mpa\",\"baseline_value\":\"0.3\",\"baseline_min\":\"0.1\",\"baseline_max\":\"0.5\",\"valid_from_utc\":\"2026-12-12 12:13:21.689\",\"valid_to_utc\":\"2026-12-12 12:13:21.821\",\"created_by\":\"3\",\"remarks\":null}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 baselineComparison",
+      "result": "合格",
+      "detail": "{\"rows\":[],\"storage\":null,\"health\":[],\"paged\":false,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 maintenances",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"6\",\"connection_id\":\"1\",\"maintenance_type\":\"INSPECTION\",\"performed_at_utc\":\"2026-12-12 12:13:21.851\",\"performed_by\":\"3\",\"next_due_date\":\"2027-01-01\",\"description\":\"試験点検\",\"result\":\"良好\"}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 maintenanceDue",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"connection_id\":\"1\",\"maintenance_type\":\"INSPECTION\",\"performed_at_utc\":\"2026-12-12 12:13:21.851\",\"next_due_date\":\"2027-01-01\",\"description\":\"試験点検\"}],\"storage\":null,\"health\":[],\"paged\":false,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 summaries",
+      "result": "合格",
+      "detail": "{\"rows\":[],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 users",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"4\",\"userid\":\"DISABLED\",\"department\":\"試験\",\"name\":\"無効試験\",\"authority\":\"管理者\",\"condition\":\"無効\"},{\"id\":\"1\",\"userid\":\"TEST001\",\"department\":\"試験\",\"name\":\"試験作業者\",\"authority\":\"作業者\",\"condition\":\"有効\"},{\"id\":\"2\",\"userid\":\"TEST002\",\"department\":\"試験\",\"name\":\"試験承認者\",\"authority\":\"承認者\",\"condition\":\"有効\"},{\"id\":\"3\",\"userid\":\"TEST003\",\"department\":\"試験\",\"name\":\"試験管理者\",\"authority\":\"管理者\",\"condition\":\"有効\"}],\"storage\":null,\"health\":[],\"paged\":false,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 logs",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"21\",\"logged_at_utc\":\"2026-12-12 12:13:22.105\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"ack\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"record=2\"},{\"id\":\"20\",\"logged_at_utc\":\"2026-12-12 12:13:21.854\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"19\",\"logged_at_utc\":\"2026-12-12 12:13:21.822\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"closeBaseline\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"18\",\"logged_at_utc\":\"2026-12-12 12:13:21.697\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"baseline\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"17\",\"logged_at_utc\":\"2026-12-12 12:13:21.674\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"endOperation\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"16\",\"logged_at_utc\":\"2026-12-12 12:13:21.403\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"operation\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"15\",\"logged_at_utc\":\"2026-12-12 12:13:21.116\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"threshold_save\",\"user_id\":\"3\",\"message\":\"Threshold settings changed\",\"detail\":\"connection=1\"},{\"id\":\"14\",\"logged_at_utc\":\"2026-12-12 12:13:17.409\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"13\",\"logged_at_utc\":\"2026-12-12 12:13:17.247\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"12\",\"logged_at_utc\":\"2026-12-12 12:13:16.980\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"threshold_save\",\"user_id\":\"3\",\"message\":\"Threshold settings changed\",\"detail\":\"connection=1\"},{\"id\":\"11\",\"logged_at_utc\":\"2026-12-12 12:07:14.448\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"10\",\"logged_at_utc\":\"2026-12-12 12:07:14.197\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"threshold_save\",\"user_id\":\"3\",\"message\":\"Threshold settings changed\",\"detail\":\"connection=1\"},{\"id\":\"9\",\"logged_at_utc\":\"2026-12-12 12:04:05.666\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"8\",\"logged_at_utc\":\"2026-12-12 12:04:05.409\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"threshold_save\",\"user_id\":\"3\",\"message\":\"Threshold settings changed\",\"detail\":\"connection=1\"},{\"id\":\"7\",\"logged_at_utc\":\"2026-12-12 12:02:21.603\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"ack\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"record=1\"},{\"id\":\"6\",\"logged_at_utc\":\"2026-12-12 12:02:21.401\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"maintenance\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"5\",\"logged_at_utc\":\"2026-12-12 12:02:21.368\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"closeBaseline\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"4\",\"logged_at_utc\":\"2026-12-12 12:02:21.259\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"baseline\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"3\",\"logged_at_utc\":\"2026-12-12 12:02:21.240\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"endOperation\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"2\",\"logged_at_utc\":\"2026-12-12 12:02:21.029\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"operation\",\"user_id\":\"3\",\"message\":\"Management change\",\"detail\":\"connection=1\"},{\"id\":\"1\",\"logged_at_utc\":\"2026-12-12 12:02:20.764\",\"log_level\":\"INFO\",\"component\":\"web-management\",\"event_code\":\"threshold_save\",\"user_id\":\"3\",\"message\":\"Threshold settings changed\",\"detail\":\"connection=1\"}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 loginHistory",
+      "result": "合格",
+      "detail": "{\"rows\":[{\"id\":\"42\",\"attempted_at_utc\":\"2026-12-12 12:13:20.963\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"41\",\"attempted_at_utc\":\"2026-12-12 12:13:15.147\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"40\",\"attempted_at_utc\":\"2026-12-12 12:12:19.290\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"RATE_LIMITED\"},{\"id\":\"39\",\"attempted_at_utc\":\"2026-12-12 12:12:19.273\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"38\",\"attempted_at_utc\":\"2026-12-12 12:12:19.253\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"37\",\"attempted_at_utc\":\"2026-12-12 12:12:19.232\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"36\",\"attempted_at_utc\":\"2026-12-12 12:12:19.212\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"35\",\"attempted_at_utc\":\"2026-12-12 12:12:19.188\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"34\",\"attempted_at_utc\":\"2026-12-12 12:12:16.655\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"33\",\"attempted_at_utc\":\"2026-12-12 12:12:14.117\",\"user_id\":\"2\",\"login_id\":\"TEST002\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"32\",\"attempted_at_utc\":\"2026-12-12 12:12:11.353\",\"user_id\":\"1\",\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"31\",\"attempted_at_utc\":\"2026-12-12 12:12:10.841\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"30\",\"attempted_at_utc\":\"2026-12-12 12:12:10.806\",\"user_id\":null,\"login_id\":\"UNKNOWN\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"29\",\"attempted_at_utc\":\"2026-12-12 12:12:10.778\",\"user_id\":null,\"login_id\":\"DISABLED\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"28\",\"attempted_at_utc\":\"2026-12-12 12:07:12.397\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"27\",\"attempted_at_utc\":\"2026-12-12 12:05:50.778\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"RATE_LIMITED\"},{\"id\":\"26\",\"attempted_at_utc\":\"2026-12-12 12:05:50.764\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"25\",\"attempted_at_utc\":\"2026-12-12 12:05:50.744\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"24\",\"attempted_at_utc\":\"2026-12-12 12:05:50.725\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"23\",\"attempted_at_utc\":\"2026-12-12 12:05:50.706\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"22\",\"attempted_at_utc\":\"2026-12-12 12:05:50.684\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"21\",\"attempted_at_utc\":\"2026-12-12 12:05:48.195\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"20\",\"attempted_at_utc\":\"2026-12-12 12:05:45.607\",\"user_id\":\"2\",\"login_id\":\"TEST002\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"19\",\"attempted_at_utc\":\"2026-12-12 12:05:42.796\",\"user_id\":\"1\",\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"18\",\"attempted_at_utc\":\"2026-12-12 12:05:42.281\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"17\",\"attempted_at_utc\":\"2026-12-12 12:05:42.252\",\"user_id\":null,\"login_id\":\"UNKNOWN\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"16\",\"attempted_at_utc\":\"2026-12-12 12:05:42.221\",\"user_id\":null,\"login_id\":\"DISABLED\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"15\",\"attempted_at_utc\":\"2026-12-12 12:04:03.699\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"14\",\"attempted_at_utc\":\"2026-12-12 12:03:44.187\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"13\",\"attempted_at_utc\":\"2026-12-12 12:02:20.606\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"12\",\"attempted_at_utc\":\"2026-12-12 12:01:38.431\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"RATE_LIMITED\"},{\"id\":\"11\",\"attempted_at_utc\":\"2026-12-12 12:01:38.413\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"10\",\"attempted_at_utc\":\"2026-12-12 12:01:38.388\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"9\",\"attempted_at_utc\":\"2026-12-12 12:01:38.367\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"8\",\"attempted_at_utc\":\"2026-12-12 12:01:38.344\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"7\",\"attempted_at_utc\":\"2026-12-12 12:01:38.322\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"6\",\"attempted_at_utc\":\"2026-12-12 12:01:35.898\",\"user_id\":\"3\",\"login_id\":\"TEST003\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"5\",\"attempted_at_utc\":\"2026-12-12 12:01:33.367\",\"user_id\":\"2\",\"login_id\":\"TEST002\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"4\",\"attempted_at_utc\":\"2026-12-12 12:01:30.385\",\"user_id\":\"1\",\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"SUCCESS\"},{\"id\":\"3\",\"attempted_at_utc\":\"2026-12-12 12:01:29.905\",\"user_id\":null,\"login_id\":\"TEST001\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"2\",\"attempted_at_utc\":\"2026-12-12 12:01:29.875\",\"user_id\":null,\"login_id\":\"UNKNOWN\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"},{\"id\":\"1\",\"attempted_at_utc\":\"2026-12-12 12:01:29.842\",\"user_id\":null,\"login_id\":\"DISABLED\",\"client_ip\":\"127.0.0.1\",\"result\":\"INVALID_CREDENTIALS\"}],\"storage\":null,\"health\":[],\"paged\":true,\"hasNext\":false}"
+    },
+    {
+      "name": "管理参照 status",
+      "result": "合格",
+      "detail": "{\"rows\":[],\"dbAvailable\":true,\"health\":[{\"item\":\"/media/kakuichi/raspberrypihdd\",\"state\":\"確認不可\",\"detail\":\"mountinfo参照不可\"},{\"item\":\"/var/lib/mysql\",\"state\":\"確認不可\",\"detail\":\"mountinfo参照不可\"},{\"item\":\"/opt/tomcat/logs\",\"state\":\"確認不可\",\"detail\":\"mountinfo参照不可\"},{\"item\":\"/opt/coolingWaterMonitoring/data\",\"state\":\"確認不可\",\"detail\":\"mountinfo参照不可\"},{\"item\":\"mariadb.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"tomcat.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-master-tunnel.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-water-collector.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-water-mysql-sync.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-water-alarm.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-water-summary.service\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-water-backup.timer\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"},{\"item\":\"cooling-storage-monitor.timer\",\"state\":\"確認不可\",\"detail\":\"systemd参照（稼働品質の保証ではない）\"}],\"storage\":null,\"paged\":false,\"hasNext\":false}"
+    },
+    {
+      "name": "参照 api/overview",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "参照 api/masters",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "参照 api/system-profile",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "JST日別帳票・有効値集計",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "帳票Excel生成",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "旧形式診断を正常としない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "不正JSON診断を正常としない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "診断欠測を0にしない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "有効な診断値0を保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "型不一致の診断を正常としない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未知Heartbeatを正常としない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "診断原文のHTML非実行",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "同じ値の再描画で計器DOMを保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "監視画面1920×1080横はみ出しなし",
+      "result": "合格",
+      "detail": "{\"w\":1920,\"h\":1080,\"vw\":1920,\"vh\":1080}"
+    },
+    {
+      "name": "監視画面1920×1080一画面表示",
+      "result": "合格",
+      "detail": "{\"w\":1920,\"h\":1080,\"vw\":1920,\"vh\":1080}"
+    },
+    {
+      "name": "監視画面1600×900横はみ出しなし",
+      "result": "合格",
+      "detail": "{\"w\":1600,\"h\":900,\"vw\":1600,\"vh\":900}"
+    },
+    {
+      "name": "監視画面1600×900一画面表示",
+      "result": "合格",
+      "detail": "{\"w\":1600,\"h\":900,\"vw\":1600,\"vh\":900}"
+    },
+    {
+      "name": "監視画面1366×768横はみ出しなし",
+      "result": "合格",
+      "detail": "{\"w\":1366,\"h\":768,\"vw\":1366,\"vh\":768}"
+    },
+    {
+      "name": "監視画面1366×768一画面表示",
+      "result": "合格",
+      "detail": "{\"w\":1366,\"h\":768,\"vw\":1366,\"vh\":768}"
+    },
+    {
+      "name": "監視画面1280×720横はみ出しなし",
+      "result": "合格",
+      "detail": "{\"w\":1280,\"h\":720,\"vw\":1280,\"vh\":720}"
+    },
+    {
+      "name": "監視画面1280×720一画面表示",
+      "result": "合格",
+      "detail": "{\"w\":1280,\"h\":720,\"vw\":1280,\"vh\":720}"
+    },
+    {
+      "name": "監視画面1024×768横はみ出しなし",
+      "result": "合格",
+      "detail": "{\"w\":1024,\"h\":768,\"vw\":1024,\"vh\":768}"
+    },
+    {
+      "name": "収集元・時刻の複合索引利用",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "10万件保存時も取得上限10000件以内",
+      "result": "合格",
+      "detail": "132ms / 7198件"
+    },
+    {
+      "name": "読取ユーザーのPIN参照拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "共通マスタへの更新権限なし",
+      "result": "合格",
+      "detail": ""
+    }
+  ],
+  "interaction": [
+    {
+      "name": "HTTPS証明書・接続IPの検証成功",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "HTTPSのセッションCookie Secure/HttpOnly",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "欠測NULLを0に置換しない",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "有効な流量0を保持する",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "診断詳細の展開",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "グラフ表示条件の切替",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "全画面表示",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "全画面終了",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "履歴次頁",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "履歴前頁",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面からcsvダウンロード",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面からxlsxダウンロード",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面から閾値保存",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "閾値入力の半角化",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面から保全履歴登録",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面とサーバーの入力正規化",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "Unicode空白を画面とDBで半角化",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "画面側で絵文字を送信前に拒否",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証済でもIDE設定を非公開 .project",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証済でもIDE設定を非公開 .classpath",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証済でもIDE設定を非公開 .settings/org.eclipse.jdt.core.prefs",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未認証でもIDE設定を非公開 .project",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未認証でもIDE設定を非公開 .classpath",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "未認証でもIDE設定を非公開 .settings/org.eclipse.jdt.core.prefs",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "帳票・傾向の印刷ボタン",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "取得失敗時も過去値を保持",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "取得失敗の警告表示",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "取得復旧の表示",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "認証切れ時はログイン画面へ戻る",
+      "result": "合格",
+      "detail": ""
+    },
+    {
+      "name": "操作時のブラウザ例外なし",
+      "result": "合格",
+      "detail": ""
+    }
+  ],
+  "sql": [
+    {
+      "name": "新規構築SQLで14表生成",
+      "result": "合格"
+    },
+    {
+      "name": "索引差分SQLの再実行で重複なし",
+      "result": "合格"
+    },
+    {
+      "name": "索引変更前後の10万件データCHECKSUM一致",
+      "result": "合格"
+    }
+  ],
+  "deploy": [
+    {
+      "name": "停止前失敗で現行維持",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "停止直後の失敗で旧版維持",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "JSP退避直後の失敗で旧キャッシュ復旧",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "旧WAR退避後の失敗で旧版復旧",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "新版起動後の失敗で旧WAR・展開・JSP復旧",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "停止失敗時は現行ファイルを変更しない",
+      "result": "合格",
+      "detail": "隔離ファイルで実関数を実行。systemctl/HTTPSは模擬。"
+    },
+    {
+      "name": "配備スクリプト内Python構文",
+      "result": "合格",
+      "detail": "本体は未実行"
+    }
+  ],
+  "offline": [
+    {
+      "name": "実DB停止時の測定API503",
+      "result": "合格"
+    },
+    {
+      "name": "実DB停止時の担当者一覧は操作不可",
+      "result": "合格"
+    },
+    {
+      "name": "実DB停止時の認証は503",
+      "result": "合格"
+    },
+    {
+      "name": "障害応答に接続情報・認証情報を出さない",
+      "result": "合格"
+    }
+  ],
+  "unit": [
+    {
+      "name": "集計 加重件数",
+      "result": "合格"
+    },
+    {
+      "name": "集計 加重平均",
+      "result": "合格"
+    },
+    {
+      "name": "集計 合成母標準偏差",
+      "result": "合格"
+    },
+    {
+      "name": "集計 欠測件数の加算",
+      "result": "合格"
+    },
+    {
+      "name": "集計 平均範囲不正の拒否",
+      "result": "合格"
+    },
+    {
+      "name": "集計 不正平均時の状態維持",
+      "result": "合格"
+    },
+    {
+      "name": "集計 分散オーバーフロー拒否",
+      "result": "合格"
+    },
+    {
+      "name": "集計 分散異常時の状態維持",
+      "result": "合格"
+    },
+    {
+      "name": "集計 有効値0の保持",
+      "result": "合格"
+    },
+    {
+      "name": "集計 NaN拒否",
+      "result": "合格"
+    },
+    {
+      "name": "集計 NaN時の状態維持",
+      "result": "合格"
+    },
+    {
+      "name": "入力 NULLは未入力",
+      "result": "合格"
+    },
+    {
+      "name": "入力 全角英数字・全角空白",
+      "result": "合格"
+    },
+    {
+      "name": "入力 NBSP・細い空白の半角化",
+      "result": "合格"
+    },
+    {
+      "name": "入力 空白のみは未入力",
+      "result": "合格"
+    },
+    {
+      "name": "入力 先頭0の維持",
+      "result": "合格"
+    },
+    {
+      "name": "入力 数値0の維持",
+      "result": "合格"
+    },
+    {
+      "name": "入力 Unicode改行拒否",
+      "result": "合格"
+    },
+    {
+      "name": "入力 Unicode段落区切り拒否",
+      "result": "合格"
+    },
+    {
+      "name": "入力 不可視文字拒否",
+      "result": "合格"
+    },
+    {
+      "name": "入力 サロゲート拒否",
+      "result": "合格"
+    },
+    {
+      "name": "入力 HTML危険文字拒否",
+      "result": "合格"
+    },
+    {
+      "name": "入力 備考500文字の維持",
+      "result": "合格"
+    }
+  ]
+}
